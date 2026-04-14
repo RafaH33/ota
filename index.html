@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madalozzo Advocacia | Desbloqueio de Contas em Marketplaces</title>
+  <meta name="description" content="Sua conta no Mercado Livre, Shopee, Amazon ou Instagram foi bloqueada? Otávio Madalozzo, advogado especialista, pode te ajudar a recuperar sua conta e seus fundos com agilidade." />
+  <meta name="author" content="Otávio Madalozzo — OAB/RS 129.778" />
+  <meta property="og:title" content="Madalozzo Advocacia | Desbloqueio de Contas em Marketplaces" />
+  <meta property="og:description" content="Advogado especialista em desbloqueio de contas e valores retidos em marketplaces." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:      #080808;
+      --black-mid:  #111111;
+      --black-card: #181818;
+      --black-soft: #1f1f1f;
+      --yellow:     #f5c800;
+      --yellow-lt:  #ffd93d;
+      --yellow-dk:  #d4ac00;
+      --white:      #ffffff;
+      --off-white:  #f9f8f5;
+      --gray-100:   #ebebeb;
+      --gray-300:   #cccccc;
+      --gray-400:   #999999;
+      --gray-700:   #2e2e2e;
+      --green-wa:   #25d366;
+      --radius-sm:  6px;
+      --radius:     12px;
+      --radius-lg:  20px;
+      --shadow-sm:  0 2px 8px rgba(0,0,0,.08);
+      --shadow:     0 8px 32px rgba(0,0,0,.10);
+      --shadow-lg:  0 20px 60px rgba(0,0,0,.15);
+      --transition: .28s cubic-bezier(.4,0,.2,1);
+      --max-w:      1120px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--gray-700);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Skip link ─────────────────────────────────────────────────── */
+    .skip-link {
+      position: absolute; top: -100%; left: 1rem;
+      background: var(--yellow); color: var(--black);
+      padding: .5rem 1rem; border-radius: var(--radius);
+      font-weight: 700; z-index: 9999;
+      transition: top var(--transition);
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ── Layout ────────────────────────────────────────────────────── */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 1.75rem; }
+    .section    { padding: 6rem 0; }
+    .section--dark { background: var(--black); }
+    .section--off  { background: var(--off-white); }
+
+    /* ── Typography ────────────────────────────────────────────────── */
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .5rem;
+      font-size: .72rem; font-weight: 700;
+      letter-spacing: .12em; text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: .85rem;
+    }
+    .eyebrow::before {
+      content: '';
+      display: block; width: 24px; height: 2px;
+      background: var(--yellow);
+      flex-shrink: 0;
+    }
+
+    h1 { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; line-height: 1.08; }
+    h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; line-height: 1.18; }
+    h3 { font-family: 'Inter', sans-serif; font-weight: 700; line-height: 1.3; }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      color: var(--black);
+      margin-bottom: .75rem;
+    }
+    .section-title--light { color: var(--white); }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--gray-400);
+      max-width: 560px;
+    }
+    .section-sub--center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-sub--light { color: rgba(255,255,255,.55); }
+
+    .section-header { margin-bottom: 3.5rem; }
+    .section-header--center { text-align: center; }
+
+    /* ── Buttons ───────────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: .55rem;
+      padding: .9rem 1.9rem; border-radius: var(--radius);
+      font-size: .92rem; font-weight: 600;
+      text-decoration: none; cursor: pointer;
+      transition: all var(--transition); border: none;
+      letter-spacing: .01em;
+      white-space: nowrap;
+    }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    .btn--primary {
+      background: var(--yellow); color: var(--black);
+      box-shadow: 0 4px 16px rgba(245,200,0,.25);
+    }
+    .btn--primary:hover {
+      background: var(--yellow-lt);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(245,200,0,.45);
+    }
+
+    .btn--wa {
+      background: var(--green-wa); color: var(--white);
+      box-shadow: 0 4px 16px rgba(37,211,102,.25);
+    }
+    .btn--wa:hover {
+      background: #1ebe5d;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(37,211,102,.45);
+    }
+
+    .btn--ghost {
+      background: transparent;
+      border: 1.5px solid rgba(255,255,255,.25);
+      color: rgba(255,255,255,.85);
+    }
+    .btn--ghost:hover {
+      border-color: var(--yellow);
+      color: var(--yellow);
+      transform: translateY(-2px);
+    }
+
+    .btn--lg { padding: 1.1rem 2.25rem; font-size: 1rem; }
+
+    /* ── Header ────────────────────────────────────────────────────── */
+    header {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 200;
+      background: transparent;
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+    header.scrolled {
+      background: rgba(8,8,8,.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(255,255,255,.07);
+    }
+
+    nav {
+      display: flex; align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex; align-items: center;
+      text-decoration: none; flex-shrink: 0;
+    }
+    .logo__img {
+      height: 38px; width: auto;
+      filter: brightness(0) invert(1);
+    }
+
+    .nav__links { list-style: none; display: flex; gap: 2.25rem; }
+    .nav__links a {
+      color: rgba(255,255,255,.65); text-decoration: none;
+      font-size: .875rem; font-weight: 500;
+      transition: color var(--transition);
+      letter-spacing: .01em;
+    }
+    .nav__links a:hover { color: var(--yellow); }
+
+    .nav__right { display: flex; align-items: center; gap: 1rem; }
+
+    /* Mobile nav */
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: .5rem;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--white);
+      transition: all var(--transition);
+      transform-origin: center;
+    }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed; inset: 0; top: 76px;
+      background: var(--black-mid);
+      flex-direction: column; align-items: center;
+      justify-content: center; gap: 2.5rem;
+      z-index: 199;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: var(--white); text-decoration: none;
+      font-size: 1.4rem; font-weight: 600;
+      transition: color var(--transition);
+    }
+    .mobile-menu a:hover { color: var(--yellow); }
+
+    @media (max-width: 860px) {
+      .nav__links, .nav__right .btn { display: none; }
+      .hamburger { display: flex; }
+    }
+
+    /* ── Hero ──────────────────────────────────────────────────────── */
+    .hero {
+      background: var(--black);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex; align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 9rem 0 6rem;
+    }
+
+    /* Subtle radial glow */
+    .hero::after {
+      content: '';
+      position: absolute; right: -10%; top: -20%;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle at 60% 40%, rgba(245,200,0,.09) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    /* Vertical stripe accent */
+    .hero__stripe {
+      position: absolute; left: 0; top: 0; bottom: 0;
+      width: 4px;
+      background: linear-gradient(to bottom, transparent, var(--yellow), transparent);
+      opacity: .6;
+    }
+
+    .hero__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 780px;
+      position: relative; z-index: 1;
+    }
+
+    .hero__kicker {
+      display: flex; align-items: center; gap: .75rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero__kicker-line {
+      width: 40px; height: 2px;
+      background: var(--yellow);
+    }
+    .hero__kicker-text {
+      font-size: .72rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+      color: var(--yellow);
+    }
+
+    .hero h1 {
+      font-size: clamp(3.2rem, 7vw, 5.5rem);
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--yellow);
+      position: relative;
+    }
+
+    .hero__lead {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,.6);
+      margin-bottom: 2.5rem;
+      max-width: 500px;
+      line-height: 1.75;
+    }
+
+    .hero__ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+
+    .hero__trust {
+      display: flex; align-items: center; gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: .5rem;
+      font-size: .82rem; color: rgba(255,255,255,.5);
+    }
+    .trust-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--yellow);
+      flex-shrink: 0;
+    }
+
+    /* Photo side */
+    .hero__photo-wrap {
+      position: relative;
+    }
+    .hero__photo-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 40px 80px rgba(0,0,0,.5);
+    }
+    .hero__photo-frame::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(8,8,8,.5) 0%, transparent 50%);
+      z-index: 1;
+    }
+    .hero__photo {
+      display: block;
+      width: 100%; height: 600px;
+      object-fit: cover; object-position: center top;
+    }
+
+    .hero__photo-badge {
+      position: absolute; bottom: 1.5rem; left: 1.5rem;
+      z-index: 2;
+      background: var(--yellow);
+      color: var(--black);
+      font-size: .75rem; font-weight: 800;
+      letter-spacing: .06em; text-transform: uppercase;
+      padding: .5rem 1.1rem; border-radius: 99px;
+    }
+
+    /* Floating card */
+    .hero__stat-card {
+      position: absolute; top: 2rem; right: -2rem;
+      background: rgba(255,255,255,.05);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.4rem;
+      min-width: 160px;
+    }
+    .hero__stat-card .stat-num {
+      font-size: 1.75rem; font-weight: 800;
+      color: var(--yellow); line-height: 1;
+      margin-bottom: .2rem;
+    }
+    .hero__stat-card .stat-label {
+      font-size: .75rem; color: rgba(255,255,255,.55);
+      font-weight: 500;
+    }
+
+    @media (max-width: 1000px) {
+      .hero__stat-card { right: -1rem; }
+    }
+    @media (max-width: 860px) {
+      .hero { padding: 8rem 0 5rem; min-height: auto; }
+    }
+
+    /* ── Trust bar ─────────────────────────────────────────────────── */
+    .trust-bar {
+      background: var(--yellow);
+      padding: 1.1rem 0;
+    }
+    .trust-bar__inner {
+      display: flex; align-items: center;
+      justify-content: center;
+      gap: 2.5rem; flex-wrap: wrap;
+    }
+    .trust-bar__item {
+      display: flex; align-items: center; gap: .6rem;
+      font-size: .82rem; font-weight: 700;
+      color: var(--black);
+      letter-spacing: .01em;
+    }
+    .trust-bar__item svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ── Stats ─────────────────────────────────────────────────────── */
+    .stats {
+      background: var(--black-mid);
+      padding: 5rem 0;
+    }
+    .stats__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+    }
+    .stat-box {
+      padding: 2.5rem 2rem;
+      text-align: center;
+      border-right: 1px solid rgba(255,255,255,.06);
+      position: relative;
+    }
+    .stat-box:last-child { border-right: none; }
+    .stat-box__num {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 800;
+      color: var(--yellow);
+      line-height: 1; margin-bottom: .4rem;
+    }
+    .stat-box__label {
+      font-size: .82rem; font-weight: 500;
+      color: rgba(255,255,255,.45);
+      text-transform: uppercase; letter-spacing: .08em;
+    }
+
+    @media (max-width: 640px) {
+      .stats__grid { grid-template-columns: 1fr 1fr; }
+      .stat-box { border-right: 1px solid rgba(255,255,255,.06); }
+      .stat-box:nth-child(2n) { border-right: none; }
+      .stat-box:nth-child(1), .stat-box:nth-child(2) { border-bottom: 1px solid rgba(255,255,255,.06); }
+    }
+
+    /* ── Problema ─────────────────────────────────────────────────── */
+    .problem__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .problem-card {
+      background: var(--white);
+      border: 1.5px solid var(--gray-100);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .problem-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0;
+      width: 3px; height: 0;
+      background: var(--yellow);
+      transition: height .4s ease;
+    }
+    .problem-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: transparent; }
+    .problem-card:hover::before { height: 100%; }
+
+    .problem-card__icon {
+      width: 52px; height: 52px;
+      background: rgba(245,200,0,.1);
+      border-radius: var(--radius);
+      display: grid; place-items: center;
+      font-size: 1.4rem; margin-bottom: 1.4rem;
+    }
+    .problem-card h3 { font-size: 1rem; margin-bottom: .55rem; color: var(--black); }
+    .problem-card p  { color: var(--gray-400); font-size: .925rem; line-height: 1.65; }
+
+    /* ── Como funciona ────────────────────────────────────────────── */
+    .process__wrap {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+      margin-top: 1rem;
+    }
+
+    /* Horizontal connecting line */
+    .process__wrap::before {
+      content: '';
+      position: absolute; top: 36px; left: calc(12.5% + 1rem); right: calc(12.5% + 1rem);
+      height: 1px; background: linear-gradient(to right, var(--yellow), rgba(245,200,0,.15));
+      z-index: 0;
+    }
+
+    .step {
+      text-align: center; padding: 0 1.25rem;
+      position: relative; z-index: 1;
+    }
+
+    .step__num {
+      width: 72px; height: 72px;
+      background: var(--yellow); color: var(--black);
+      border-radius: 50%;
+      display: grid; place-items: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem; font-weight: 800;
+      margin: 0 auto 1.5rem;
+      box-shadow: 0 8px 24px rgba(245,200,0,.3);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .step:hover .step__num {
+      transform: scale(1.08);
+      box-shadow: 0 12px 32px rgba(245,200,0,.5);
+    }
+
+    .step h3 { font-size: .975rem; margin-bottom: .4rem; color: var(--black); }
+    .step p   { color: var(--gray-400); font-size: .875rem; line-height: 1.6; }
+
+    @media (max-width: 700px) {
+      .process__wrap { grid-template-columns: 1fr 1fr; gap: 2.5rem 0; }
+      .process__wrap::before { display: none; }
+    }
+    @media (max-width: 400px) {
+      .process__wrap { grid-template-columns: 1fr; }
+    }
+
+    /* ── Attorney ─────────────────────────────────────────────────── */
+    .attorney__inner {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .attorney__photo-wrap { position: relative; }
+
+    .attorney__photo-frame {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .attorney__photo-frame::after {
+      content: '';
+      position: absolute; inset: 0;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid rgba(245,200,0,.2);
+      pointer-events: none;
+    }
+
+    .attorney__photo {
+      display: block;
+      width: 100%; height: 540px;
+      object-fit: cover; object-position: center top;
+    }
+
+    .attorney__oab-chip {
+      position: absolute; bottom: -1rem; right: 1.5rem;
+      background: var(--yellow); color: var(--black);
+      font-size: .72rem; font-weight: 800;
+      letter-spacing: .06em; text-transform: uppercase;
+      padding: .5rem 1.25rem; border-radius: 99px;
+      box-shadow: 0 4px 16px rgba(245,200,0,.4);
+    }
+
+    .attorney__content .eyebrow { margin-bottom: 1rem; }
+
+    .attorney__name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      font-weight: 800; color: var(--black);
+      line-height: 1.1; margin-bottom: .3rem;
+    }
+    .attorney__role {
+      font-size: .9rem; font-weight: 600;
+      color: var(--yellow);
+      letter-spacing: .04em; text-transform: uppercase;
+      margin-bottom: 1.75rem;
+    }
+    .attorney__bio {
+      font-size: 1rem; color: var(--gray-400);
+      line-height: 1.8; margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .attorney__list {
+      list-style: none;
+      display: flex; flex-direction: column; gap: .9rem;
+      margin-bottom: 2.5rem;
+    }
+    .attorney__list li {
+      display: flex; align-items: flex-start; gap: .75rem;
+      font-size: .925rem; color: var(--gray-700);
+    }
+    .check-icon {
+      width: 22px; height: 22px;
+      background: rgba(245,200,0,.12);
+      border-radius: 50%;
+      display: grid; place-items: center;
+      flex-shrink: 0; margin-top: 1px;
+      color: var(--yellow); font-size: .7rem; font-weight: 900;
+    }
+
+    @media (max-width: 900px) {
+      .attorney__inner { grid-template-columns: 1fr; gap: 3rem; }
+      .attorney__photo-wrap { max-width: 380px; margin: 0 auto; }
+      .attorney__photo { height: 460px; }
+    }
+
+    /* ── Plataformas (novo visual) ────────────────────────────────── */
+    .platforms-section { padding: 5rem 0; }
+    .platforms__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .platform-pill {
+      background: var(--black-card);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      display: flex; align-items: center; gap: .75rem;
+      color: var(--white); font-weight: 600; font-size: .9rem;
+      transition: all var(--transition);
+    }
+    .platform-pill:hover {
+      border-color: var(--yellow);
+      background: rgba(245,200,0,.06);
+      transform: translateY(-3px);
+    }
+    .platform-pill__dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--yellow); flex-shrink: 0;
+    }
+    @media (max-width: 700px) {
+      .platforms__grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 400px) {
+      .platforms__grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── CTA Banner ───────────────────────────────────────────────── */
+    .cta-band {
+      background: var(--yellow);
+      padding: 5.5rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-band::before {
+      content: '';
+      position: absolute; top: -60px; right: -60px;
+      width: 240px; height: 240px;
+      border-radius: 50%;
+      background: rgba(0,0,0,.05);
+      pointer-events: none;
+    }
+    .cta-band::after {
+      content: '';
+      position: absolute; bottom: -80px; left: -80px;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: rgba(0,0,0,.04);
+      pointer-events: none;
+    }
+    .cta-band__inner { position: relative; z-index: 1; }
+    .cta-band h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--black); margin-bottom: .75rem;
+    }
+    .cta-band p {
+      font-size: 1.1rem; color: rgba(0,0,0,.65);
+      margin-bottom: 2.25rem;
+      max-width: 520px; margin-left: auto; margin-right: auto;
+    }
+    .cta-band__btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn--dark { background: var(--black); color: var(--white); }
+    .btn--dark:hover {
+      background: var(--black-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(0,0,0,.35);
+    }
+
+    /* ── Contato ──────────────────────────────────────────────────── */
+    .contact__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .contact-card {
+      background: var(--black-card);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      display: flex; flex-direction: column;
+      gap: .85rem;
+      border: 1px solid rgba(255,255,255,.06);
+      transition: all var(--transition);
+    }
+    .contact-card:hover {
+      border-color: rgba(245,200,0,.3);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,.3);
+    }
+    .contact-card__icon {
+      width: 48px; height: 48px;
+      background: rgba(245,200,0,.1);
+      border-radius: var(--radius);
+      display: grid; place-items: center;
+      font-size: 1.3rem;
+    }
+    .contact-card__label {
+      font-size: .7rem; font-weight: 700;
+      letter-spacing: .1em; text-transform: uppercase;
+      color: var(--yellow);
+    }
+    .contact-card__value {
+      font-size: 1rem; font-weight: 600;
+      color: var(--white); text-decoration: none;
+      word-break: break-all;
+      transition: color var(--transition);
+    }
+    .contact-card__value:hover { color: var(--yellow); }
+    .contact-card__hint {
+      font-size: .8rem; color: rgba(255,255,255,.35);
+    }
+
+    @media (max-width: 700px) {
+      .contact__grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── Footer ───────────────────────────────────────────────────── */
+    footer {
+      background: var(--black);
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding: 3rem 1.5rem 2rem;
+    }
+    .footer__inner {
+      display: flex; align-items: flex-start;
+      justify-content: space-between;
+      gap: 2rem; flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .footer__brand img {
+      height: 34px; filter: brightness(0) invert(1);
+      margin-bottom: 1rem;
+    }
+    .footer__brand p {
+      font-size: .82rem; color: rgba(255,255,255,.35);
+      max-width: 260px; line-height: 1.65;
+    }
+    .footer__links {
+      display: flex; flex-direction: column;
+      gap: .6rem;
+    }
+    .footer__links a {
+      font-size: .85rem; color: rgba(255,255,255,.45);
+      text-decoration: none; transition: color var(--transition);
+    }
+    .footer__links a:hover { color: var(--yellow); }
+    .footer__bottom {
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding-top: 1.5rem;
+      display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer__bottom p {
+      font-size: .78rem; color: rgba(255,255,255,.3);
+    }
+    .footer__bottom strong { color: var(--yellow); }
+
+    /* ── WhatsApp float ───────────────────────────────────────────── */
+    .wa-float {
+      position: fixed; bottom: 2rem; right: 2rem;
+      z-index: 300;
+      display: flex; align-items: center; gap: .75rem;
+      background: var(--green-wa);
+      color: var(--white); text-decoration: none;
+      padding: .85rem 1.4rem .85rem 1.1rem;
+      border-radius: 99px;
+      font-size: .875rem; font-weight: 700;
+      box-shadow: 0 8px 32px rgba(37,211,102,.45);
+      transition: all var(--transition);
+    }
+    .wa-float:hover {
+      background: #1ebe5d;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(37,211,102,.6);
+    }
+    .wa-float__icon { font-size: 1.3rem; flex-shrink: 0; }
+
+    @media (max-width: 500px) {
+      .wa-float span.wa-float__text { display: none; }
+      .wa-float { padding: 1rem; border-radius: 50%; }
+    }
+
+    /* ── Animations ───────────────────────────────────────────────── */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+    [data-reveal].visible {
+      opacity: 1;
+      transform: none;
+    }
+    [data-reveal-delay="1"] { transition-delay: .1s; }
+    [data-reveal-delay="2"] { transition-delay: .2s; }
+    [data-reveal-delay="3"] { transition-delay: .3s; }
+    [data-reveal-delay="4"] { transition-delay: .4s; }
+
+    /* ── Divider ──────────────────────────────────────────────────── */
+    .divider {
+      width: 48px; height: 3px;
+      background: var(--yellow);
+      border-radius: 99px;
+      margin-bottom: 1.5rem;
+    }
+    .divider--center { margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ── Header ─────────────────────────────────────────────────────── -->
+  <header id="site-header">
+    <nav class="container" aria-label="Navegação principal">
+      <a href="#" class="logo" aria-label="Madalozzo Advocacia">
+        <img src="img/logosvg.svg" alt="Madalozzo Advocacia" class="logo__img" />
+      </a>
+
+      <ul class="nav__links">
+        <li><a href="#problema">O Problema</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#advogado">O Advogado</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="nav__right">
+        <a
+          href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+          class="btn btn--wa"
+          target="_blank" rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <button class="hamburger" aria-label="Menu" aria-expanded="false" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true">
+    <a href="#problema" class="mobile-link">O Problema</a>
+    <a href="#como-funciona" class="mobile-link">Como Funciona</a>
+    <a href="#advogado" class="mobile-link">O Advogado</a>
+    <a href="#contato" class="mobile-link">Contato</a>
+    <a
+      href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+      class="btn btn--wa btn--lg"
+      target="_blank" rel="noopener noreferrer"
+    >&#128172; Falar pelo WhatsApp</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ── Hero ───────────────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__stripe" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__inner">
+
+          <div class="hero__content">
+            <div class="hero__kicker">
+              <div class="hero__kicker-line"></div>
+              <span class="hero__kicker-text">Especialista em Marketplaces · OAB/RS 129.778</span>
+            </div>
+
+            <h1 id="hero-heading">
+              Sua conta foi<br>
+              <em>bloqueada?</em><br>
+              Resolva agora.
+            </h1>
+
+            <p class="hero__lead">
+              Recupere seu acesso e os valores retidos no Mercado Livre, Shopee,
+              Amazon e muito mais — com suporte jurídico especializado e resultados
+              no mesmo dia.
+            </p>
+
+            <div class="hero__ctas">
+              <a
+                href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+                class="btn btn--wa btn--lg"
+                target="_blank" rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Consulta gratuita agora
+              </a>
+              <a href="#como-funciona" class="btn btn--ghost btn--lg">Como funciona</a>
+            </div>
+
+            <div class="hero__trust">
+              <div class="trust-item">
+                <div class="trust-dot"></div>
+                Avaliação inicial gratuita
+              </div>
+              <div class="trust-item">
+                <div class="trust-dot"></div>
+                Resultado no mesmo dia
+              </div>
+              <div class="trust-item">
+                <div class="trust-dot"></div>
+                100% remoto
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Trust bar ──────────────────────────────────────────────── -->
+    <div class="trust-bar" aria-label="Diferenciais">
+      <div class="trust-bar__inner">
+        <div class="trust-bar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          Avaliação gratuita e sem compromisso
+        </div>
+        <div class="trust-bar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          Desbloqueio no mesmo dia
+        </div>
+        <div class="trust-bar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          Atendimento 100% remoto — todo o Brasil
+        </div>
+        <div class="trust-bar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          OAB/RS 129.778
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Stats ──────────────────────────────────────────────────── -->
+    <section class="stats" aria-label="Números do escritório">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat-box" data-reveal>
+            <div class="stat-box__num" data-count="100">0</div>
+            <div class="stat-box__label">Casos resolvidos</div>
+          </div>
+          <div class="stat-box" data-reveal data-reveal-delay="1">
+            <div class="stat-box__num">24h</div>
+            <div class="stat-box__label">Tempo médio de resposta</div>
+          </div>
+          <div class="stat-box" data-reveal data-reveal-delay="2">
+            <div class="stat-box__num">8+</div>
+            <div class="stat-box__label">Plataformas atendidas</div>
+          </div>
+          <div class="stat-box" data-reveal data-reveal-delay="3">
+            <div class="stat-box__num">100%</div>
+            <div class="stat-box__label">Atendimento remoto</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Problema ───────────────────────────────────────────────── -->
+    <section id="problema" class="section section--off" aria-labelledby="problema-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">Você está em risco?</div>
+          <h2 class="section-title" id="problema-heading">Bloqueios abusivos prejudicam<br>vendedores todos os dias</h2>
+          <p class="section-sub" style="margin-top:.75rem;">
+            As grandes plataformas suspendem contas e retêm valores sem aviso prévio.
+            O Judiciário brasileiro reconhece cada vez mais a ilegalidade dessas práticas.
+          </p>
+        </div>
+        <div class="problem__grid">
+          <article class="problem-card" data-reveal data-reveal-delay="1">
+            <div class="problem-card__icon" aria-hidden="true">🚫</div>
+            <h3>Conta suspensa sem motivo claro</h3>
+            <p>Plataformas bloqueiam contas de forma unilateral, sem justificativa razoável ou prazo definido para solução.</p>
+          </article>
+          <article class="problem-card" data-reveal data-reveal-delay="2">
+            <div class="problem-card__icon" aria-hidden="true">💸</div>
+            <h3>Valores retidos indevidamente</h3>
+            <p>Saldo e repasses ficam presos por semanas ou meses, comprometendo o fluxo de caixa do seu negócio.</p>
+          </article>
+          <article class="problem-card" data-reveal data-reveal-delay="3">
+            <div class="problem-card__icon" aria-hidden="true">📞</div>
+            <h3>Suporte que não resolve</h3>
+            <p>O atendimento da plataforma não dá respostas concretas — e o tempo passa enquanto seu prejuízo cresce.</p>
+          </article>
+          <article class="problem-card" data-reveal data-reveal-delay="4">
+            <div class="problem-card__icon" aria-hidden="true">⚖️</div>
+            <h3>Você tem direitos legais</h3>
+            <p>A lei brasileira protege vendedores contra bloqueios arbitrários. A ação judicial pode reverter rapidamente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Como funciona ──────────────────────────────────────────── -->
+    <section id="como-funciona" class="section" aria-labelledby="processo-heading">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <div class="eyebrow" style="justify-content:center;">Processo</div>
+          <div class="divider divider--center"></div>
+          <h2 class="section-title" id="processo-heading">Como funciona o atendimento</h2>
+          <p class="section-sub section-sub--center" style="margin-top:.75rem;">
+            Simples, transparente e focado no resultado. Sem burocracia.
+          </p>
+        </div>
+
+        <div class="process__wrap" role="list" aria-label="Etapas do atendimento">
+          <div class="step" role="listitem" data-reveal data-reveal-delay="1">
+            <div class="step__num" aria-label="Etapa 1">1</div>
+            <h3>Avaliação inicial</h3>
+            <p>Você conta sua situação gratuitamente. Analisamos as chances de êxito.</p>
+          </div>
+          <div class="step" role="listitem" data-reveal data-reveal-delay="2">
+            <div class="step__num" aria-label="Etapa 2">2</div>
+            <h3>Análise jurídica</h3>
+            <p>Identificamos o motivo do bloqueio e definimos a melhor estratégia legal.</p>
+          </div>
+          <div class="step" role="listitem" data-reveal data-reveal-delay="3">
+            <div class="step__num" aria-label="Etapa 3">3</div>
+            <h3>Ação imediata</h3>
+            <p>Agimos para desbloquear sua conta — muitas vezes com resultado no mesmo dia.</p>
+          </div>
+          <div class="step" role="listitem" data-reveal data-reveal-delay="4">
+            <div class="step__num" aria-label="Etapa 4">4</div>
+            <h3>Acompanhamento</h3>
+            <p>Monitoramos o processo até a recuperação completa da conta e dos valores.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Plataformas ────────────────────────────────────────────── -->
+    <section class="platforms-section section--dark" aria-labelledby="plataformas-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">Cobertura</div>
+          <h2 class="section-title section-title--light" id="plataformas-heading">Plataformas atendidas</h2>
+          <p class="section-sub section-sub--light" style="margin-top:.75rem;">
+            Atuamos em todas as principais plataformas de marketplace do Brasil e do mundo.
+          </p>
+        </div>
+        <div class="platforms__grid">
+          <div class="platform-pill" data-reveal data-reveal-delay="1"><span class="platform-pill__dot"></span>Mercado Livre</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="1"><span class="platform-pill__dot"></span>Mercado Pago</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="2"><span class="platform-pill__dot"></span>Shopee</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="2"><span class="platform-pill__dot"></span>Amazon</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="3"><span class="platform-pill__dot"></span>Magalu</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="3"><span class="platform-pill__dot"></span>Instagram</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="4"><span class="platform-pill__dot"></span>YouTube</div>
+          <div class="platform-pill" data-reveal data-reveal-delay="4"><span class="platform-pill__dot"></span>E mais...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Advogado ───────────────────────────────────────────────── -->
+    <section id="advogado" class="section section--off" aria-labelledby="advogado-heading">
+      <div class="container">
+        <div class="attorney__inner">
+
+          <div class="attorney__photo-wrap" data-reveal>
+            <div class="attorney__photo-frame">
+              <img
+                src="img/madalozzo.JPG"
+                alt="Otávio Madalozzo, advogado especialista em desbloqueio de contas em marketplaces"
+                class="attorney__photo"
+              />
+            </div>
+            <div class="attorney__oab-chip" aria-label="Registro OAB">OAB/RS 129.778</div>
+          </div>
+
+          <div class="attorney__content" data-reveal data-reveal-delay="2">
+            <div class="eyebrow">Quem é o especialista</div>
+            <p class="attorney__name" id="advogado-heading">Otávio<br>Madalozzo</p>
+            <p class="attorney__role">Advogado · Direito Digital & E-commerce</p>
+            <p class="attorney__bio">
+              Com atuação focada em vendedores e empreendedores digitais brasileiros,
+              Otávio Madalozzo oferece atendimento personalizado para resolver bloqueios
+              de conta e retenção de valores em marketplaces, usando tanto vias
+              extrajudiciais quanto ações judiciais quando necessário.
+            </p>
+            <ul class="attorney__list" aria-label="Diferenciais">
+              <li>
+                <div class="check-icon" aria-hidden="true">✓</div>
+                <span>Experiência sólida em análise de suspensões em marketplaces</span>
+              </li>
+              <li>
+                <div class="check-icon" aria-hidden="true">✓</div>
+                <span>Atendimento 100% remoto — todo o Brasil</span>
+              </li>
+              <li>
+                <div class="check-icon" aria-hidden="true">✓</div>
+                <span>Avaliação inicial gratuita e sem compromisso</span>
+              </li>
+              <li>
+                <div class="check-icon" aria-hidden="true">✓</div>
+                <span>Desbloqueio pode ocorrer no mesmo dia da consulta</span>
+              </li>
+            </ul>
+            <a
+              href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+              class="btn btn--primary btn--lg"
+              target="_blank" rel="noopener noreferrer"
+            >
+              Falar com o Otávio
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA Band ───────────────────────────────────────────────── -->
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="cta-band__inner">
+        <h2 id="cta-heading">Não deixe seu negócio parado</h2>
+        <p>
+          Cada dia de conta bloqueada é prejuízo real. Entre em contato agora
+          e receba uma avaliação gratuita do seu caso.
+        </p>
+        <div class="cta-band__btns">
+          <a
+            href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+            class="btn btn--dark btn--lg"
+            target="_blank" rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a href="mailto:contato@madalozzoadvocacia.com.br" class="btn btn--dark btn--lg" style="background:rgba(0,0,0,.15); color:var(--black); border: 2px solid var(--black);">
+            ✉ Enviar e-mail
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contato ────────────────────────────────────────────────── -->
+    <section id="contato" class="section section--dark" aria-labelledby="contato-heading">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <div class="eyebrow" style="justify-content:center;">Contato</div>
+          <div class="divider divider--center"></div>
+          <h2 class="section-title section-title--light" id="contato-heading">Fale com o escritório</h2>
+          <p class="section-sub section-sub--center section-sub--light" style="margin-top:.75rem;">
+            Escolha o canal de sua preferência. Atendimento rápido e sem burocracia.
+          </p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact-card" data-reveal data-reveal-delay="1">
+            <div class="contact-card__icon">💬</div>
+            <p class="contact-card__label">WhatsApp</p>
+            <a
+              href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+              class="contact-card__value"
+              target="_blank" rel="noopener noreferrer"
+            >(54) 99904-6519</a>
+            <p class="contact-card__hint">Canal preferencial · resposta imediata</p>
+          </div>
+          <div class="contact-card" data-reveal data-reveal-delay="2">
+            <div class="contact-card__icon">✉️</div>
+            <p class="contact-card__label">E-mail</p>
+            <a href="mailto:contato@madalozzoadvocacia.com.br" class="contact-card__value">
+              contato@madalozzoadvocacia.com.br
+            </a>
+            <p class="contact-card__hint">Retorno em até 24 horas</p>
+          </div>
+          <div class="contact-card" data-reveal data-reveal-delay="3">
+            <div class="contact-card__icon">📞</div>
+            <p class="contact-card__label">Telefone</p>
+            <a href="tel:+555499046519" class="contact-card__value">(54) 99904-6519</a>
+            <p class="contact-card__hint">Seg – Sex, 9h às 18h</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="img/logosvg.svg" alt="Madalozzo Advocacia" />
+          <p>Advogado especialista em desbloqueio de contas e valores retidos em marketplaces.</p>
+        </div>
+        <nav class="footer__links" aria-label="Links do rodapé">
+          <a href="#problema">O Problema</a>
+          <a href="#como-funciona">Como Funciona</a>
+          <a href="#advogado">O Advogado</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <div class="footer__links">
+          <a href="https://api.whatsapp.com/send?phone=555499046519" target="_blank" rel="noopener noreferrer">(54) 99904-6519</a>
+          <a href="mailto:contato@madalozzoadvocacia.com.br">contato@madalozzoadvocacia.com.br</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> <strong>Madalozzo Advocacia</strong> — Otávio Madalozzo, OAB/RS 129.778.</p>
+        <p>Este site tem caráter informativo e não constitui consultoria jurídica.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── WhatsApp flutuante ─────────────────────────────────────────── -->
+  <a
+    href="https://api.whatsapp.com/send?phone=555499046519&text=Gostaria%20de%20ajuda%20com%20meu%20e-commerce!"
+    class="wa-float"
+    target="_blank" rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp"
+  >
+    <span class="wa-float__icon">💬</span>
+    <span class="wa-float__text">Falar agora</span>
+  </a>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Sticky header
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    document.querySelectorAll('.mobile-link, .mobile-menu .btn').forEach(el => {
+      el.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => io.observe(el));
+
+    // Animated counter for stats
+    function animateCount(el, target, suffix = '') {
+      const duration = 1600;
+      const start = performance.now();
+      const update = (now) => {
+        const t = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(ease * target) + suffix;
+        if (t < 1) requestAnimationFrame(update);
+      };
+      requestAnimationFrame(update);
+    }
+
+    const countEl = document.querySelector('[data-count="100"]');
+    if (countEl) {
+      const counterObserver = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+          animateCount(countEl, 100, '+');
+          counterObserver.disconnect();
+        }
+      }, { threshold: 0.5 });
+      counterObserver.observe(countEl);
+    }
+  </script>
+</body>
+</html>
